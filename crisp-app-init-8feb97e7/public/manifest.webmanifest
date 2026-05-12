@@ -1,0 +1,12 @@
+{
+  "name": "Pixmagic",
+  "short_name": "Pixmagic",
+  "description": "AI photo delivery for Indian event studios.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9f3e6",
+  "theme_color": "#f5b041",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
